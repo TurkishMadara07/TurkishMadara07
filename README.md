@@ -15,6 +15,6 @@ I develop software for Minecraft and create new things in and around the game.
 - I like simple design.
 - I care about the details and don't like releasing half-finished work.
 
-**Tools I use:** Java · Python · Qt · Blender · Firebase
+**Tools I use:** Java · Python · Qt · Blender · Firebase · Supabase
 
 Currently working on: [ACT Launcher](https://github.com/TurkishMadara07/ACT-Launcher)
